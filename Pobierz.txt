@@ -1,8 +1,7 @@
-BRIDGE - pobieranie
-PC 3.4.15 i Mobile 2.4.19
+BRIDGE PC 3.4.15 i Mobile 2.4.20
 
 Windows: wypakuj cale archiwum, uruchom Polacz-PC.cmd.
 Po sprawdzeniu SHA256 uruchom BRIDGE_3.4.15_Updater.exe.
-Pliki w folderze PC sa czesciami instalatora.
 
-Android: zainstaluj BridgeMobile2419.apk.
+Android: zainstaluj BridgeMobile2420.apk.
+Starsza wersja Mobile 2.4.19 pozostaje w archiwum.
