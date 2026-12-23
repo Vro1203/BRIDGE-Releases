@@ -1,7 +1,5 @@
-BRIDGE PC 3.4.15 i Mobile 2.4.20
+BRIDGE Mobile 2.4.23 i PC 3.4.15
 
-Windows: wypakuj cale archiwum, uruchom Polacz-PC.cmd.
-Po sprawdzeniu SHA256 uruchom BRIDGE_3.4.15_Updater.exe.
-
-Android: zainstaluj BridgeMobile2420.apk.
-Starsza wersja Mobile 2.4.19 pozostaje w archiwum.
+Android: BridgeMobile2423.apk.
+Starszy PC: wypakuj Aktualizuj-PC.zip i uruchom Aktualizuj-PC.cmd.
+Wersja PC 3.4.14 lub starsza nie obsluguje sterowania czatem.
