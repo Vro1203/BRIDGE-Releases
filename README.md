@@ -1,11 +1,11 @@
 # BRIDGE-Releases
 BRIDGE PC — publiczne wydania i podpisane aktualizacje Windows x64.
 
-## BRIDGE Mobile 2.4.21
+## BRIDGE Mobile 2.4.22
 
-[Pobierz APK](https://raw.githubusercontent.com/Vro1203/BRIDGE-Releases/main/BridgeMobile2421.apk)
+[Pobierz APK](https://raw.githubusercontent.com/Vro1203/BRIDGE-Releases/main/BridgeMobile2422.apk)
 
-[Pobierz ZIP](https://raw.githubusercontent.com/Vro1203/BRIDGE-Releases/main/BridgeMobile2421.zip)
+[Pobierz ZIP](https://raw.githubusercontent.com/Vro1203/BRIDGE-Releases/main/BridgeMobile2422.zip)
 
 Zakładki Podgląd, Chat, Vitals, Ustawienia. Poprawiony pasek wiadomości, wyszukiwarka modeli oraz obsługa załączników i klawiatury.
 
